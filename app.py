@@ -7,7 +7,7 @@ import google.generativeai as genai
 
 genai.configure(api_key=os.getenv("GOOGLE_API_KEY"))
 
-model = genai.GenerativeModel("gemini-1.5-flash") 
+model = genai.GenerativeModel("gemini-2.5-flash") 
 
 def my_output(query):
     response = model.generate_content(query) 
